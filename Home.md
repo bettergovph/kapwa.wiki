@@ -1,6 +1,6 @@
 ### Pinned links
 
-- [Roadmap to v1.0[(https://github.com/bettergovph/kapwa/wiki/Roadmap-to-Kapwa-Design-System-v1)
+- [Roadmap to v1.0](https://github.com/bettergovph/kapwa/wiki/Roadmap-to-Kapwa-Design-System-v1)
 - [Design System Foundations](https://www.figma.com/design/GbxLRVkVHA6JFlcBULZKRQ/KAPWA--Styles?node-id=27-82&t=GMJ956KS68JiwQPe-1) from @maaraquel08
 - [Design System Components](https://discord.com/channels/1415670958710325270/1419326169718718484/1419505119103418419) from @maaraquel08
 - [Design System Audit](https://www.figma.com/board/JekPEzqjScujR6ELwRzTVg/Component-Audit?node-id=0-1&p=f&t=XHx64FOw5oV5NFpp-0)
