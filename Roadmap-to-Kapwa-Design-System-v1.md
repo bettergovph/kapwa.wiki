@@ -1,3 +1,5 @@
+- [Roadmap to v1.0](https://github.com/bettergovph/kapwa/wiki/Roadmap-to-Kapwa-Design-System-v1)
+
 # Phase 1: Using aliases
 - move exportable qualified elements and components into respective folder within kapwa-design-system (move /components, /elements, /lib (non-components/elements))
 - create tokens folder and add scss and tailwind configs in it
