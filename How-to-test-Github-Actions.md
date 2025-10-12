@@ -1,3 +1,16 @@
+### OSX
+1. Install docker for OSX: https://docs.docker.com/docker-for-mac/install/
+2. Open docker desktop, create an account and login if you have not already
+3. Install act
+```sh
+brew install act
+``
+4. Run act:
+```sh
+act pull_request
+```
+
+### Windows
 1. Install docker for windows: https://docs.docker.com/desktop/setup/install/windows-install/
 2. Go through the set-up
 
