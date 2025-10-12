@@ -4,8 +4,9 @@
 3. Install act
 ```sh
 brew install act
-``
-4. Run act:
+```
+
+4. Run act against the target you're looking to test ie: `pull_request`:
 ```sh
 act pull_request
 ```
@@ -17,8 +18,6 @@ act pull_request
 ```sh
 wsl --update
 ```
-
-<img width="950" height="539" alt="image" src="https://github.com/user-attachments/assets/b9a37c18-99a4-45d2-b6c1-bf6316c30aa5" /> 
 
 3. Enable virtualization: https://learn.microsoft.com/en-us/virtualization/windowscontainers/quick-start/set-up-environment?tabs=dockerce#windows-10-and-windows-11
 
